@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "degree": 2,
+      "dimension": 10,
+      "layers": [
+        4,
+        2,
+        4
+      ],
+      "polynomial_bits": 7,
+      "theoretical_mu": 3
+    },
+    {
+      "degree": 3,
+      "dimension": 15,
+      "layers": [
+        6,
+        3,
+        6
+      ],
+      "polynomial_bits": 11,
+      "theoretical_mu": 3
+    },
+    {
+      "degree": 4,
+      "dimension": 20,
+      "layers": [
+        8,
+        4,
+        8
+      ],
+      "polynomial_bits": 19,
+      "theoretical_mu": 3
+    }
+  ],
+  "scope": "Jacobi and layer dimensions verified; covering dimension theoretical, not exhaustive"
+}

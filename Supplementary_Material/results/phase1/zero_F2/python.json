@@ -1,0 +1,37 @@
+{
+  "aut_generators": 0,
+  "aut_nodes": 0,
+  "aut_order": 1,
+  "automorphisms": [
+    [
+      0
+    ]
+  ],
+  "case": "zero_F2",
+  "engine": "python",
+  "gl_order": 1,
+  "mu": null,
+  "n": 0,
+  "orbits": [
+    {
+      "basis": [],
+      "cover": false,
+      "dimension": 0,
+      "orbit_size": 1,
+      "representative": [
+        0
+      ],
+      "union_size": 1
+    }
+  ],
+  "p": 2,
+  "status": "exact",
+  "subalgebras": 1,
+  "subspaces": [
+    1
+  ],
+  "unpruned_gl_verified": true,
+  "vector_orbits": [
+    1
+  ]
+}

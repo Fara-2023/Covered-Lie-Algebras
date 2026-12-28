@@ -1,0 +1,21 @@
+{
+  "actions": [
+    [
+      0,
+      1
+    ]
+  ],
+  "invariant_subspaces": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "kernel_vectors": [
+    0,
+    1
+  ]
+}

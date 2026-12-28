@@ -1,0 +1,62 @@
+{
+  "catalog": {
+    "aut_generators": 0,
+    "aut_nodes": 1,
+    "aut_order": 1,
+    "automorphisms": [
+      [
+        0,
+        1
+      ]
+    ],
+    "case": "A1_F2",
+    "engine": "python",
+    "gl_order": 1,
+    "mu": null,
+    "n": 1,
+    "orbits": [
+      {
+        "basis": [],
+        "cover": false,
+        "dimension": 0,
+        "orbit_size": 1,
+        "representative": [
+          0
+        ],
+        "union_size": 1
+      },
+      {
+        "basis": [
+          [
+            1
+          ]
+        ],
+        "cover": false,
+        "dimension": 1,
+        "orbit_size": 1,
+        "representative": [
+          0,
+          1
+        ],
+        "union_size": 2
+      }
+    ],
+    "p": 2,
+    "status": "exact",
+    "subalgebras": 2,
+    "subspaces": [
+      1,
+      1
+    ],
+    "unpruned_gl_verified": true,
+    "vector_orbits": [
+      1,
+      1
+    ]
+  },
+  "structural": {
+    "center_dimension": 1,
+    "derived_dimension": 0,
+    "nilpotency_class": 1
+  }
+}

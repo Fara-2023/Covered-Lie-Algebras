@@ -1,0 +1,17 @@
+{
+  "aut_order": 24,
+  "capable": true,
+  "case": "H1_F2",
+  "cover_aut_order": 384,
+  "cover_dimension": 5,
+  "ell": 1,
+  "epicenter_dimension": 0,
+  "lifting_stabilizer": 384,
+  "mu": 2,
+  "mu_cover": 3,
+  "multiplier": 2,
+  "n": 3,
+  "p": 2,
+  "status": "PYTHON_ONLY",
+  "tau": 1
+}

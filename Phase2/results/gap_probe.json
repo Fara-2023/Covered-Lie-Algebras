@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/home/farangisj/anaconda3/envs/gap-env/bin/gap",
+    "-q",
+    "-A",
+    "-c",
+    "Print(\"GAP_VERSION=\", GAPInfo.Version, \"\\n\"); QUIT;"
+  ],
+  "returncode": 0,
+  "stdout": "GAP_VERSION=4.16.1\n",
+  "stderr": ""
+}

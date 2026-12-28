@@ -1,0 +1,697 @@
+{
+  "exact_mu": 2,
+  "minimal_orbits": [
+    {
+      "basis": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "cover": true,
+      "dimension": 2,
+      "orbit_size": 84,
+      "representative": [
+        0,
+        1,
+        8,
+        9
+      ],
+      "union_size": 64
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "cover": true,
+      "dimension": 2,
+      "orbit_size": 112,
+      "representative": [
+        0,
+        1,
+        32,
+        33
+      ],
+      "union_size": 64
+    }
+  ],
+  "rank_constructions": [
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 2,
+      "p": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 3,
+      "p": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 4,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 5,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 6,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 7,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 8,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 9,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 10,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 11,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 12,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 13,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        4
+      ],
+      "constructed_dimension": 4,
+      "d": 14,
+      "p": 2,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 2,
+      "p": 3,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 3,
+      "p": 3,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 4,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 5,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 6,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 7,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 8,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 9,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 10,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 11,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 12,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 13,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        4
+      ],
+      "constructed_dimension": 4,
+      "d": 14,
+      "p": 3,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 2,
+      "p": 5,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1
+      ],
+      "constructed_dimension": 2,
+      "d": 3,
+      "p": 5,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 4,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        1
+      ],
+      "constructed_dimension": 3,
+      "d": 5,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 6,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "constructed_dimension": 3,
+      "d": 7,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 8,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "constructed_dimension": 4,
+      "d": 9,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 10,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "constructed_dimension": 4,
+      "d": 11,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 12,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "constructed_dimension": 4,
+      "d": 13,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "blocks": [
+        1,
+        2,
+        4
+      ],
+      "constructed_dimension": 4,
+      "d": 14,
+      "p": 5,
+      "ranks": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    }
+  ]
+}

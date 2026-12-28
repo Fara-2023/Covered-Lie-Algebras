@@ -1,0 +1,605 @@
+{
+  "cases": [
+    {
+      "aut_order": 6,
+      "capable": true,
+      "case": "A2_F2",
+      "cover_aut_order": 24,
+      "cover_dimension": 3,
+      "ell": 1,
+      "epicenter_dimension": 0,
+      "lifting_stabilizer": 24,
+      "mu": 1,
+      "mu_cover": 2,
+      "multiplier": 1,
+      "n": 2,
+      "p": 2,
+      "status": "REPLAY_PASS",
+      "tau": 1
+    },
+    {
+      "aut_order": 48,
+      "capable": true,
+      "case": "A2_F3",
+      "cover_aut_order": 432,
+      "cover_dimension": 3,
+      "ell": 1,
+      "epicenter_dimension": 0,
+      "lifting_stabilizer": 432,
+      "mu": 1,
+      "mu_cover": 2,
+      "multiplier": 1,
+      "n": 2,
+      "p": 3,
+      "status": "REPLAY_PASS",
+      "tau": 1
+    },
+    {
+      "aut_order": 24,
+      "capable": true,
+      "case": "H1_F2",
+      "cover_aut_order": 384,
+      "cover_dimension": 5,
+      "ell": 1,
+      "epicenter_dimension": 0,
+      "lifting_stabilizer": 384,
+      "mu": 2,
+      "mu_cover": 3,
+      "multiplier": 2,
+      "n": 3,
+      "p": 2,
+      "status": "REPLAY_PASS",
+      "tau": 1
+    },
+    {
+      "aut_order": 1,
+      "capable": false,
+      "case": "A1_F2",
+      "cover_aut_order": 1,
+      "cover_dimension": 1,
+      "ell": 0,
+      "epicenter_dimension": 1,
+      "lifting_stabilizer": 1,
+      "mu": null,
+      "mu_cover": null,
+      "multiplier": 0,
+      "n": 1,
+      "p": 2,
+      "status": "REPLAY_PASS",
+      "tau": 0
+    },
+    {
+      "aut_order": 6,
+      "capable": true,
+      "case": "affine_F3",
+      "cover_aut_order": 6,
+      "cover_dimension": 2,
+      "ell": 0,
+      "epicenter_dimension": 0,
+      "lifting_stabilizer": 6,
+      "mu": null,
+      "mu_cover": null,
+      "multiplier": 0,
+      "n": 2,
+      "p": 3,
+      "status": "REPLAY_PASS",
+      "tau": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "A2_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 3,
+      "original_order_equal": true,
+      "original_phase": 2,
+      "role": "base",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "A2_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 5,
+      "original_order_equal": false,
+      "original_phase": 2,
+      "role": "cover",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "A2_F3",
+      "complete_signatures_equal": true,
+      "orbit_count": 3,
+      "original_order_equal": true,
+      "original_phase": 2,
+      "role": "base",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "A2_F3",
+      "complete_signatures_equal": true,
+      "orbit_count": 5,
+      "original_order_equal": false,
+      "original_phase": 2,
+      "role": "cover",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "H1_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 5,
+      "original_order_equal": false,
+      "original_phase": 2,
+      "role": "base",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "H1_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 13,
+      "original_order_equal": false,
+      "original_phase": 1,
+      "role": "cover",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "A1_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 2,
+      "original_order_equal": true,
+      "original_phase": 2,
+      "role": "base",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "A1_F2",
+      "complete_signatures_equal": true,
+      "orbit_count": 2,
+      "original_order_equal": true,
+      "original_phase": 2,
+      "role": "cover",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "affine_F3",
+      "complete_signatures_equal": true,
+      "orbit_count": 4,
+      "original_order_equal": false,
+      "original_phase": 2,
+      "role": "base",
+      "status": "REPLAY_PASS"
+    },
+    {
+      "case": "affine_F3",
+      "complete_signatures_equal": true,
+      "orbit_count": 4,
+      "original_order_equal": false,
+      "original_phase": 1,
+      "role": "cover",
+      "status": "REPLAY_PASS"
+    }
+  ],
+  "live_gap_run": false,
+  "mutation_checks": [
+    {
+      "case": "A2_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A2_F3",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "H1_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "A1_F2",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "base"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "dimension",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "representative",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "orbit_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "union_size",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "cover",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "missing",
+      "rejected": true,
+      "role": "cover"
+    },
+    {
+      "case": "affine_F3",
+      "mutation": "duplicate",
+      "rejected": true,
+      "role": "cover"
+    }
+  ],
+  "status": "REPLAY_PASS"
+}

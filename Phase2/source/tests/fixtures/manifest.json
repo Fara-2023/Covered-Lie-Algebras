@@ -1,0 +1,280 @@
+[
+  {
+    "case": "A2_F2",
+    "role": "base",
+    "spec": {
+      "id": "A2_F2",
+      "p": 2,
+      "n": 2,
+      "brackets": []
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A2_F2/base/gap_raw.txt",
+    "source_brackets": [],
+    "sha256": "fccf7a8c22cac30ea6fd5387aeaf9bd1652123411efe902662f51443de3493d9",
+    "fixture": "A2_F2_base.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "A2_F2",
+    "role": "cover",
+    "spec": {
+      "id": "H1_F2",
+      "p": 2,
+      "n": 3,
+      "brackets": [
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A2_F2/cover/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        2,
+        1
+      ]
+    ],
+    "sha256": "29d203324339553035dbfb2a7e215174251a5f7fdba98d9c81782169358ff66b",
+    "fixture": "A2_F2_cover.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "A2_F3",
+    "role": "base",
+    "spec": {
+      "id": "A2_F3",
+      "p": 3,
+      "n": 2,
+      "brackets": []
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A2_F3/base/gap_raw.txt",
+    "source_brackets": [],
+    "sha256": "68911850a6ef6f864985b3715e81ad44fce17d56aad2c7fb62e71cf2d28d5b69",
+    "fixture": "A2_F3_base.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "A2_F3",
+    "role": "cover",
+    "spec": {
+      "id": "H1_F3",
+      "p": 3,
+      "n": 3,
+      "brackets": [
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A2_F3/cover/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        2,
+        1
+      ]
+    ],
+    "sha256": "c2b86b9c681d40fbb9e83a0bffc25184e8706fda8b44e197b9cdd733c3f43201",
+    "fixture": "A2_F3_cover.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "H1_F2",
+    "role": "base",
+    "spec": {
+      "id": "H1_F2",
+      "p": 2,
+      "n": 3,
+      "brackets": [
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/H1_F2/base/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        2,
+        1
+      ]
+    ],
+    "sha256": "29d203324339553035dbfb2a7e215174251a5f7fdba98d9c81782169358ff66b",
+    "fixture": "H1_F2_base.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "H1_F2",
+    "role": "cover",
+    "spec": {
+      "id": "f23_F2",
+      "p": 2,
+      "n": 5,
+      "brackets": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase1_PASS_20261227_171947_643924.zip",
+    "source_entry": "04_main_results/results/f23_F2/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        3,
+        -1
+      ],
+      [
+        1,
+        2,
+        4,
+        -1
+      ]
+    ],
+    "sha256": "1716242b6844b07699fb7a6353510747b0ee51914f7024bf4ff61585ae4a9b1b",
+    "fixture": "H1_F2_cover.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 1
+  },
+  {
+    "case": "A1_F2",
+    "role": "base",
+    "spec": {
+      "id": "A1_F2",
+      "p": 2,
+      "n": 1,
+      "brackets": []
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A1_F2/base/gap_raw.txt",
+    "source_brackets": [],
+    "sha256": "1d96025c6fab86bd8d630597664ab5b3ecc4f7f5ed3521410a727e20d0559499",
+    "fixture": "A1_F2_base.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "A1_F2",
+    "role": "cover",
+    "spec": {
+      "id": "A1_F2",
+      "p": 2,
+      "n": 1,
+      "brackets": []
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/A1_F2/cover/gap_raw.txt",
+    "source_brackets": [],
+    "sha256": "1d96025c6fab86bd8d630597664ab5b3ecc4f7f5ed3521410a727e20d0559499",
+    "fixture": "A1_F2_cover.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "affine_F3",
+    "role": "base",
+    "spec": {
+      "id": "affine_F3",
+      "p": 3,
+      "n": 2,
+      "brackets": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase2_FAILED_20261227_173007_378804.zip",
+    "source_entry": "results/affine_F3/base/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "sha256": "bea7e8eb1c6a182df0900948cd83ccb5f639fd111f66480179d0b6dea0f0087b",
+    "fixture": "affine_F3_base.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 2
+  },
+  {
+    "case": "affine_F3",
+    "role": "cover",
+    "spec": {
+      "id": "affine_F3",
+      "p": 3,
+      "n": 2,
+      "brackets": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_archive": "CLA_Phase1_PASS_20261227_171947_643924.zip",
+    "source_entry": "03_subalgebra_orbits/results/affine2_F3/gap_raw.txt",
+    "source_brackets": [
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "sha256": "bea7e8eb1c6a182df0900948cd83ccb5f639fd111f66480179d0b6dea0f0087b",
+    "fixture": "affine_F3_cover.txt",
+    "gap_version": "4.16.1",
+    "original_phase": 1
+  }
+]

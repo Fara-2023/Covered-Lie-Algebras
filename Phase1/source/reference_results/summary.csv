@@ -1,0 +1,13 @@
+case,p,n,mu,expected,aut_order,subalgebras,subalgebra_orbits,gl_crosscheck,reference,status,gap_version,seconds
+A2_F2,2,2,1,1,6,5,3,True,Example abelian,PASS,4.12.1,0.415
+A2_F3,3,2,1,1,48,6,3,True,Example abelian,PASS,4.12.1,0.4
+A3_F2,2,3,1,1,168,16,4,True,Example abelian,PASS,4.12.1,0.402
+H1_F2,2,3,2,2,24,12,5,True,"C(i), A(vi), B",PASS,4.12.1,0.417
+H1_F3,3,3,2,2,432,19,5,True,"C(i), A(vi), B",PASS,4.12.1,0.683
+H1_A1_F2,2,4,3,3,192,43,10,True,"C(ii), B",PASS,4.12.1,0.581
+filiform4_F2,2,4,infinity,infinity,32,31,12,True,E(i) negative case,PASS,4.12.1,0.623
+affine2_F3,3,2,infinity,infinity,6,6,4,True,negative nonnilpotent test,PASS,4.12.1,0.423
+H1_H1_F2,2,6,4,4,18432,625,27,False,Theorem B direct-sum example,PASS,4.12.1,15.734
+f23_F2,2,5,3,3,384,98,13,False,"D(ii), E(i), A(v)",PASS,4.12.1,0.625
+zero_F2,2,0,infinity,infinity,1,1,1,True,definition,PASS,4.12.1,0.546
+A1_F2,2,1,infinity,infinity,1,2,2,True,definition,PASS,4.12.1,0.399

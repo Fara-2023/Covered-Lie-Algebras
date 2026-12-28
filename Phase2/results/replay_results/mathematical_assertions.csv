@@ -1,0 +1,6 @@
+case,p,n,cover_dimension,multiplier,epicenter_dimension,capable,mu,mu_cover,aut_order,cover_aut_order,lifting_stabilizer,ell,tau,status
+A2_F2,2,2,3,1,0,True,1,2,6,24,24,1,1,REPLAY_PASS
+A2_F3,3,2,3,1,0,True,1,2,48,432,432,1,1,REPLAY_PASS
+H1_F2,2,3,5,2,0,True,2,3,24,384,384,1,1,REPLAY_PASS
+A1_F2,2,1,1,0,1,False,,,1,1,1,0,0,REPLAY_PASS
+affine_F3,3,2,2,0,0,True,,,6,6,6,0,0,REPLAY_PASS

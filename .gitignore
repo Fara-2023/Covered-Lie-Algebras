@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+runs/
+CLA_Phase*_Work*/
+CLA_Phase*_Fresh_Work*/

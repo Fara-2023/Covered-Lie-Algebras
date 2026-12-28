@@ -1,0 +1,4 @@
+notebook ARGV_PASS 'Print("GAP_VERSION=", GAPInfo.Version, "\\n"); QUIT;'
+phase2 ARGV_PASS 'Print("GAP_VERSION=", GAPInfo.Version, "\\n"); QUIT;'
+phase1_runner ARGV_PASS 'Print("GAP_VERSION=", GAPInfo.Version, "\\n"); QUIT;'
+3/3 argument checks passed; no live GAP computation performed.

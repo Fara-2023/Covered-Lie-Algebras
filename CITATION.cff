@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these computations, please cite the accompanying computational companion."
+title: "Covered Lie Algebras: computational reproducibility package"
+authors:
+  - family-names: Johari
+    given-names: Farangis
+type: software

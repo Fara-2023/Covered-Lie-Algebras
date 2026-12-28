@@ -1,0 +1,10 @@
+# CLA Phase 3 — development release
+Extract the ZIP, open Jupyter in CLA_Phase3, and run each notebook or 00_Master_Run_All. GAP is detected from PATH or the existing conda environment. Set GAP_CMD if necessary. Python-only mode is explicit. No new packages other than Jupyter are required for execution.
+
+Scope: 01 exact H1+A1 over F3 and invariant subspaces/cores; 02 block rank constructions and exact f32 over F2; 03 binary quadratic central module only; 04 restriction of scalars over GF(4), GF(8), GF(16), Jacobi and central layers only; 05 finite sl2 contrasts; 06 A3 Schur cover and H2 epicenter. Full f24, imperfect fields, characteristic-zero semisimple verification, larger multiplier action and noncapable quotient bound remain incomplete. Theoretical values are labeled separately. COMPLETED_SCOPED is not a proof of a general theorem. No live GAP test was possible in the build environment. Python tests 01,03,04,05 completed; 02 exceeded local time budget, 06 not run. Checkpoints hash result.json only; auxiliary outputs are not authenticated. The existing exact engine can be expensive. Do not publish as a completed validation suite yet. Results ZIPs are created after the task loop, not after a failed initial GAP probe. CSV summary and JSON detailed results are produced; GAP raw DAT and scripts are produced for exact GAP runs. LaTeX table export is not implemented.
+
+## Export revision 0.3.1
+The external launcher exports a single final folder and matching ZIP, including categorized copies, raw results, checksums, and a scoped execution report. Run `python tests/test_export.py` to test packaging. No license selected. Mathematical scope is unchanged. The exported notebooks can be run from the repository root (set working directory to the parent of notebooks).
+
+## Repair release
+Task 06 passes the required timeout to verify. The external repair launcher imports tasks 01–05 from the original results archive after checking SHA256 and source compatibility, and executes task 06 only. Prior results retain their original checkpoint fingerprints and provenance. No new mathematical coverage is claimed.

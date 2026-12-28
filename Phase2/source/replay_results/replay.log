@@ -1,0 +1,11 @@
+A2_F2 base REPLAY_PASS original order equal: True
+A2_F2 cover REPLAY_PASS original order equal: False
+A2_F3 base REPLAY_PASS original order equal: True
+A2_F3 cover REPLAY_PASS original order equal: False
+H1_F2 base REPLAY_PASS original order equal: False
+H1_F2 cover REPLAY_PASS original order equal: False
+A1_F2 base REPLAY_PASS original order equal: True
+A1_F2 cover REPLAY_PASS original order equal: True
+affine_F3 base REPLAY_PASS original order equal: False
+affine_F3 cover REPLAY_PASS original order equal: False
+REPLAY_PASS: 10 archived comparisons, 70 negative controls, all five mathematical case checks.

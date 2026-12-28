@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+**/results/
+aggregate/
+CLA_Phase1_Work/
+*_executed.ipynb
+executed.ipynb
+*.zip
+*.log

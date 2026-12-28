@@ -1,0 +1,8 @@
+results/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+
+launcher.log
+launcher_status.json
+gap_probe.log
